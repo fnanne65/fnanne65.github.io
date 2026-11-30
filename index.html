@@ -18,6 +18,9 @@
       --text: #0f1b2a;
       --muted: #46586e;
       --accent: #0f6e8c;
+      --sponsor: #bf3989;
+      --sponsor-bg: rgba(191, 57, 137, 0.1);
+      --sponsor-border: rgba(191, 57, 137, 0.35);
       --border: #d7e0ea;
       --badge-bg: rgba(15, 110, 140, 0.1);
     }
@@ -29,6 +32,9 @@
         --text: #f3f7fb;
         --muted: #b1c2d6;
         --accent: #52e5f5;
+        --sponsor: #f778ba;
+        --sponsor-bg: rgba(247, 120, 186, 0.14);
+        --sponsor-border: rgba(247, 120, 186, 0.4);
         --border: #26384f;
         --badge-bg: rgba(82, 229, 245, 0.12);
       }
@@ -62,13 +68,24 @@
     .hero-banner {
       display: block;
       width: 100%;
-      height: auto;
-      aspect-ratio: 16 / 9;
+      aspect-ratio: 32 / 9;
+      max-height: 220px;
       object-fit: cover;
+      object-position: center 50%;
       border-bottom: 1px solid var(--border);
     }
+    .banner-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 28px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-soft);
+    }
     .hero-body {
-      padding: 28px;
+      padding: 26px 28px 28px;
     }
     .eyebrow {
       display: inline-block;
@@ -78,9 +95,8 @@
       text-transform: uppercase;
       color: var(--accent);
       background: var(--badge-bg);
-      padding: 4px 10px;
+      padding: 5px 11px;
       border-radius: 999px;
-      margin-bottom: 12px;
     }
     h1 {
       margin: 0 0 10px;
@@ -130,6 +146,7 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      gap: 8px;
       padding: 10px 16px;
       border-radius: 10px;
       font-weight: 600;
@@ -153,12 +170,21 @@
         color: #0c121b;
       }
     }
+    .btn-sponsor {
+      background: var(--sponsor-bg);
+      color: var(--text);
+      border-color: var(--sponsor-border);
+    }
+    .heart-icon {
+      color: var(--sponsor);
+      flex-shrink: 0;
+    }
     .note-box {
       background: var(--badge-bg);
       border-left: 4px solid var(--accent);
       border-radius: 8px;
       padding: 14px 16px;
-      margin-top: 14px;
+      margin-top: 16px;
       font-size: 0.94rem;
     }
     .note-box a {
@@ -189,8 +215,21 @@
         width="1024"
         height="576"
       />
-      <div class="hero-body">
+      <div class="banner-bar">
         <span class="eyebrow">Independent Developer</span>
+        <a
+          class="btn btn-sponsor"
+          href="https://github.com/sponsors/fnanne65"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="heart-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+            <path fill="currentColor" d="M4.25 2.5c-1.336 0-2.75 1.164-2.75 3 0 2.15 1.58 4.144 3.365 5.682A20.565 20.565 0 0 0 8 13.393a20.561 20.561 0 0 0 3.135-2.211C12.92 9.644 14.5 7.65 14.5 5.5c0-1.836-1.414-3-2.75-3-1.373 0-2.609.986-3.029 2.456a.749.749 0 0 1-1.442 0C6.859 3.486 5.623 2.5 4.25 2.5Z"/>
+          </svg>
+          Sponsor on GitHub
+        </a>
+      </div>
+      <div class="hero-body">
         <h1>frannan</h1>
         <p>
           Building calm, practical, privacy-first Android apps designed for families, caregivers, and older adults.
@@ -229,15 +268,21 @@
         Dementia Reminder Clock is built and maintained independently in my spare time as a completely free tool for families and caregivers. All features are free forever — there are no paywalls, subscriptions, or ads.
       </p>
       <p>
-        If the app has helped your family, hearing your feedback or sharing a kind review on Google Play is the biggest encouragement!
+        If this project has helped your family and you would like to contribute to ongoing development, you can sponsor my work on GitHub — or simply share a kind review on Google Play.
       </p>
-      <!--
-        Optional external support link (e.g., Ko-fi, Buy Me a Coffee, or GitHub Sponsors):
-        Uncomment and replace YOUR_LINK_HERE whenever you're ready.
       <div class="actions">
-        <a class="btn btn-primary" href="YOUR_LINK_HERE" rel="noopener noreferrer" target="_blank">Buy Me a Coffee</a>
+        <a
+          class="btn btn-sponsor"
+          href="https://github.com/sponsors/fnanne65"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="heart-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+            <path fill="currentColor" d="M4.25 2.5c-1.336 0-2.75 1.164-2.75 3 0 2.15 1.58 4.144 3.365 5.682A20.565 20.565 0 0 0 8 13.393a20.561 20.561 0 0 0 3.135-2.211C12.92 9.644 14.5 7.65 14.5 5.5c0-1.836-1.414-3-2.75-3-1.373 0-2.609.986-3.029 2.456a.749.749 0 0 1-1.442 0C6.859 3.486 5.623 2.5 4.25 2.5Z"/>
+          </svg>
+          Sponsor on GitHub
+        </a>
       </div>
-      -->
       <div class="note-box">
         <strong>Have a question, language request, or bug report?</strong><br />
         Email <a href="mailto:support.frannan@gmail.com">support.frannan@gmail.com</a> anytime.
@@ -245,7 +290,7 @@
     </section>
 
     <footer>
-      &copy; 2026 frannan · <a href="https://fnanne65.github.io/dayclock-privacy/">Privacy Policy</a> · <a href="mailto:support.frannan@gmail.com">support.frannan@gmail.com</a>
+      &copy; 2026 frannan · <a href="https://fnanne65.github.io/dayclock-privacy/">Privacy Policy</a> · <a href="https://github.com/sponsors/fnanne65" target="_blank" rel="noopener noreferrer">GitHub Sponsors</a> · <a href="mailto:support.frannan@gmail.com">support.frannan@gmail.com</a>
     </footer>
   </main>
 </body>

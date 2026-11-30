@@ -5,36 +5,38 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>frannan — Independent Android Developer</title>
   <meta name="description" content="frannan — Independent Android developer building calm, privacy-first tools for families and everyday life, including Dementia Reminder Clock." />
+  <meta property="og:title" content="frannan — Independent Android Developer" />
+  <meta property="og:description" content="Calm, practical, privacy-first Android apps designed for families, caregivers, and older adults." />
+  <meta property="og:image" content="https://fnanne65.github.io/header-banner.jpg" />
+  <meta property="og:type" content="website" />
   <style>
     :root {
       color-scheme: light dark;
-      --bg: #f7f4ec;
+      --bg: #f4f6f9;
       --card: #ffffff;
-      --surface-soft: #f0ebe0;
-      --text: #0e1b2e;
-      --muted: #42546d;
-      --accent: #1a56a0;
-      --accent-hover: #13417a;
-      --border: #dcd5c5;
-      --badge-bg: rgba(26, 86, 160, 0.1);
+      --surface-soft: #eef2f6;
+      --text: #0f1b2a;
+      --muted: #46586e;
+      --accent: #0f6e8c;
+      --border: #d7e0ea;
+      --badge-bg: rgba(15, 110, 140, 0.1);
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #0b1018;
-        --card: #131c2b;
-        --surface-soft: #1a2538;
-        --text: #f5f7fa;
-        --muted: #b7c5d8;
-        --accent: #ffc154;
-        --accent-hover: #ffd17a;
-        --border: #26364d;
-        --badge-bg: rgba(255, 193, 84, 0.14);
+        --bg: #0c121b;
+        --card: #141e2c;
+        --surface-soft: #1b283b;
+        --text: #f3f7fb;
+        --muted: #b1c2d6;
+        --accent: #52e5f5;
+        --border: #26384f;
+        --badge-bg: rgba(82, 229, 245, 0.12);
       }
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      padding: 40px 16px 56px;
+      padding: 36px 16px 56px;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
@@ -53,8 +55,20 @@
       border-radius: 20px;
       padding: 30px 28px;
     }
-    .hero {
-      padding: 34px 28px;
+    .hero-card {
+      padding: 0;
+      overflow: hidden;
+    }
+    .hero-banner {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-body {
+      padding: 28px;
     }
     .eyebrow {
       display: inline-block;
@@ -70,7 +84,7 @@
     }
     h1 {
       margin: 0 0 10px;
-      font-size: 2.1rem;
+      font-size: 2rem;
       line-height: 1.2;
     }
     h2 {
@@ -136,7 +150,7 @@
     }
     @media (prefers-color-scheme: dark) {
       .btn-primary {
-        color: #0b1018;
+        color: #0c121b;
       }
     }
     .note-box {
@@ -146,6 +160,9 @@
       padding: 14px 16px;
       margin-top: 14px;
       font-size: 0.94rem;
+    }
+    .note-box a {
+      color: var(--accent);
     }
     code {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -164,15 +181,24 @@
 </head>
 <body>
   <main>
-    <section class="card hero">
-      <span class="eyebrow">Independent Developer</span>
-      <h1>frannan</h1>
-      <p>
-        Building calm, practical, privacy-first Android apps designed for families, caregivers, and older adults.
-      </p>
-      <p class="muted">
-        Every app is designed to be simple, reliable, and respectful of your privacy — with no ads, no tracking, no accounts, and no developer backend servers.
-      </p>
+    <section class="card hero-card">
+      <img
+        class="hero-banner"
+        src="header-banner.jpg"
+        alt="FRANNAN DEVELOPER header banner"
+        width="1024"
+        height="576"
+      />
+      <div class="hero-body">
+        <span class="eyebrow">Independent Developer</span>
+        <h1>frannan</h1>
+        <p>
+          Building calm, practical, privacy-first Android apps designed for families, caregivers, and older adults.
+        </p>
+        <p class="muted">
+          Every app is designed to be simple, reliable, and respectful of your privacy — with no ads, no tracking, no accounts, and no developer backend servers.
+        </p>
+      </div>
     </section>
 
     <section class="card">

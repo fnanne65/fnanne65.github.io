@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>frannan — Independent Android Developer</title>
+  <meta name="description" content="frannan — Independent Android developer building calm, privacy-first tools for families and everyday life, including Dementia Reminder Clock." />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f4ec;
+      --card: #ffffff;
+      --surface-soft: #f0ebe0;
+      --text: #0e1b2e;
+      --muted: #42546d;
+      --accent: #1a56a0;
+      --accent-hover: #13417a;
+      --border: #dcd5c5;
+      --badge-bg: rgba(26, 86, 160, 0.1);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1018;
+        --card: #131c2b;
+        --surface-soft: #1a2538;
+        --text: #f5f7fa;
+        --muted: #b7c5d8;
+        --accent: #ffc154;
+        --accent-hover: #ffd17a;
+        --border: #26364d;
+        --badge-bg: rgba(255, 193, 84, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 16px 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 30px 28px;
+    }
+    .hero {
+      padding: 34px 28px;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--badge-bg);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 2.1rem;
+      line-height: 1.2;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.3rem;
+      color: var(--accent);
+    }
+    h3 {
+      margin: 0 0 6px;
+      font-size: 1.15rem;
+    }
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+    p:last-child {
+      margin-bottom: 0;
+    }
+    .muted {
+      color: var(--muted);
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0 18px;
+    }
+    .pill {
+      font-size: 0.85rem;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface-soft);
+      transition: opacity 0.15s ease;
+    }
+    .btn:hover {
+      opacity: 0.88;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: transparent;
+    }
+    @media (prefers-color-scheme: dark) {
+      .btn-primary {
+        color: #0b1018;
+      }
+    }
+    .note-box {
+      background: var(--badge-bg);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-top: 14px;
+      font-size: 0.94rem;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+      padding-top: 4px;
+    }
+    footer a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="card hero">
+      <span class="eyebrow">Independent Developer</span>
+      <h1>frannan</h1>
+      <p>
+        Building calm, practical, privacy-first Android apps designed for families, caregivers, and older adults.
+      </p>
+      <p class="muted">
+        Every app is designed to be simple, reliable, and respectful of your privacy — with no ads, no tracking, no accounts, and no developer backend servers.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Apps</h2>
+      <h3>Dementia Reminder Clock</h3>
+      <p class="muted" style="font-size: 0.9rem; margin-bottom: 10px;">
+        Android · Package ID: <code>com.frannan.dayclock</code>
+      </p>
+      <p>
+        Turns any Android phone or tablet into a calm, always-on bedside or desk day clock with clear day-of-week, time-of-day, and full date orientation — plus remote family calendar messages via a private Google Calendar iCal (<code>.ics</code>) link.
+      </p>
+      <div class="pill-row">
+        <span class="pill">100% Free</span>
+        <span class="pill">No Ads or Tracking</span>
+        <span class="pill">10 Display &amp; Voice Languages</span>
+        <span class="pill">Automatic Night Mode</span>
+        <span class="pill">Offline Schedule Cache</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://fnanne65.github.io/dayclock-privacy/">Privacy Policy</a>
+        <a class="btn" href="mailto:support.frannan@gmail.com?subject=Dementia%20Reminder%20Clock">Contact &amp; Feedback</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Support Independent Development</h2>
+      <p>
+        Dementia Reminder Clock is built and maintained independently in my spare time as a completely free tool for families and caregivers. All features are free forever — there are no paywalls, subscriptions, or ads.
+      </p>
+      <p>
+        If the app has helped your family, hearing your feedback or sharing a kind review on Google Play is the biggest encouragement!
+      </p>
+      <!--
+        Optional external support link (e.g., Ko-fi, Buy Me a Coffee, or GitHub Sponsors):
+        Uncomment and replace YOUR_LINK_HERE whenever you're ready.
+      <div class="actions">
+        <a class="btn btn-primary" href="YOUR_LINK_HERE" rel="noopener noreferrer" target="_blank">Buy Me a Coffee</a>
+      </div>
+      -->
+      <div class="note-box">
+        <strong>Have a question, language request, or bug report?</strong><br />
+        Email <a href="mailto:support.frannan@gmail.com">support.frannan@gmail.com</a> anytime.
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 frannan · <a href="https://fnanne65.github.io/dayclock-privacy/">Privacy Policy</a> · <a href="mailto:support.frannan@gmail.com">support.frannan@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
